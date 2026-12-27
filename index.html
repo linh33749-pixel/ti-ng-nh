@@ -1,0 +1,217 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Ôn tập Tiếng Anh 6 học kì 1</title>
+<meta name="claude:search" content="Bài ôn tập Tiếng Anh 6 học kì 1: trắc nghiệm theo từng phần, viết lại câu và viết đoạn văn có bài mẫu.">
+<style>
+:root{--b:#eef6f4;--c:#fff;--i:#12302b;--a:#0b6e5f;--l:#b9d8d1;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--b:#0f1d1a;--c:#182b27;--i:#e5f3ef;--a:#63d1bb;--l:#31504a}}
+:root[data-theme=dark]{color-scheme:dark;--b:#0f1d1a;--c:#182b27;--i:#e5f3ef;--a:#63d1bb;--l:#31504a}
+body{margin:0;background:var(--b);color:var(--i);font:17px/1.55 system-ui,sans-serif}main{max-width:660px;margin:auto;padding:16px}h1{color:var(--a);font-size:1.4rem}
+button,textarea{display:block;width:100%;box-sizing:border-box;margin:8px 0;padding:12px;font:inherit;color:var(--i);background:var(--c);border:2px solid var(--l);border-radius:10px;text-align:left;cursor:pointer}
+button:disabled{cursor:default}
+.ok{border-color:#2e9d4b;background:#2e9d4b33}.no{border-color:#d0453a;background:#d0453a33}p{white-space:pre-line}.p{background:var(--c);padding:12px;border-left:4px solid var(--a)}
+</style></head><body><main><h1>Ôn tập Tiếng Anh 6 học kì 1</h1><div id="app"></div></main><script>
+// Mỗi dòng: câu hỏi|đáp án đúng|sai1|sai2|sai3
+const S=[
+["Phát âm","",`Khác âm|[s]ugar|[s]ummer|[s]lim|[s]pring
+Khác âm|[ea]sy|r[e]mind|b[e]gin|b[e]come
+Khác âm|[s]ugar|[s]ofa|[s]ummer|[s]ometimes
+Khác âm|p[i]zza|d[i]nner|c[i]ty|w[i]nter
+Khác âm|b[i]ke|l[i]ve|w[i]ndy|s[i]ster
+Khác âm|[s]unny|[sh]ower|[sh]elter|[sh]out`],
+["Từ vựng và ngữ pháp","",`Cat Ba Island is a ___ of Viet Nam attracting a lot of foreign tourists.|natural wonder|nature wonder|wonderful nature|wonder nature
+The air in my neighbourhood is ___ with smoke from factories.|polluted|interesting|fresh|boring
+She doesn’t meet ___ new friends during her holiday.|any|some|many|a few
+Young people like countryside life because it is ___ city life.|more peaceful than|more than peaceful|noisier than|than noisier
+We often ___ our house beautifully to welcome Tet.|decorate|celebrate|make|do
+___ is a large thick bag for sleeping in, especially when you are camping.|A sleeping bag|A sleep bag|A sleepy bag|A bag for sleeping
+You ___ quiet in the library. Everybody is reading or learning.|must be|mustn’t be|can be|can’t be
+I’m going to introduce some ___ wonders of the world to you.|natural|nature|naturally|nation
+There isn’t ___ rice left in the bag.|any|some|many|a
+His room is ___ than mine.|bigger|biger|biggest|more big
+Students ___ talk during the exam.|mustn’t|should|shouldn’t|must
+Tet is a good time for family ___.|gatherings|saying|preparing|singing
+Tom asked the locals how to get to Giap Bat railway ___.|station|airport|gallery|stadium
+There aren’t many cars and motorbikes in my neighbourhood, so it’s ___.|peaceful|crowded|expensive|noisy
+Streets in my village are much ___ than streets in the city centre.|wider|wide|widest|more wide
+You ___ pick flowers in the botanical garden. It is not allowed.|mustn’t|must|should|can
+There aren’t ___ apples left in the basket.|any|some|much|a little
+Phu Quoc is a beautiful ___ in the south of Viet Nam.|island|desert|valley|tower
+People often ___ together to clean the streets before Tet.|gather|travel|protect|borrow
+There is a big ___ on the corner where I can buy medicine.|pharmacy|train station|museum|stadium
+During Tet, people give ___ to wish each other good luck.|New Year wishes|fireworks|textbooks|tickets
+Living in the city is ___ than living in the country.|more polluted|polluted|most polluted|much polluted
+Tourists can ___ in exciting activities in Nha Trang.|join|play|do|take
+Look! Boys ___ in the playground.|are playing|plays|playing|play`],
+["Thông báo: Phanxipang","Important Rules for Your Phanxipang Trip\n• You mustn't (18) ___. Keep the area clean.\n• You must bring (19) ___ food and water.\n• Enjoy the landscape from the top of the mountain. It’s amazing.\n• Make sure to bring only necessary personal items.\n• You (20) ___ bring warm clothes as it can be cold on the mountain.",`18|litter|pick|throw|travel
+19|some|a|any|an
+20|must|mustn’t|don’t|shouldn’t`],
+["Thông báo: Trang An","Hello everyone! For your next school trip, check out Trang An in Ninh Binh. It is one of the coolest places in Viet Nam.\nImagine sitting on a small wooden boat and floating down a clear blue (18) ___. You go right through deep, dark caves! It’s a bit spooky but very exciting. The mountains are huge and green. They filmed Kong: Skull Island here.\nThe air is really (19) ___, and you’ll take a break from homework. You (20) ___ bring a good camera phone because every corner is perfect for a selfie.",`18|river|sea|ocean|waterfall
+19|fresh|dirty|sweet|hot
+20|must|mustn’t|can’t|will`],
+["Thông báo: Tết","Dear Students,\nTet is coming soon! Our school will be closed from 26 January to 2 February. Remember to finish your homework and help your parents. There are (18) ___ exciting things to do. Before Tet, you (19) ___ visit the market early to buy food and gifts. Many families (20) ___ their houses with peach blossoms and lanterns.",`18|many|much|little|few
+19|should|mustn’t|can’t|might
+20|decorate|play|cook|collect`],
+["Điền từ 1: Nam","My friend is Nam. He lives in Cat Bi, a busy residential area in Hai Phong. His family lives in a modern (21) ___ with many houses, shops and supermarkets. His parents are teachers. He often (22) ___ them with the housework. He likes playing sports (23) ___ watching TV. He'd like to be a doctor. Now he (24) ___ English hard. English is (25) ___ for his future job.",`21|neighbourhood|countryside|village|farm
+22|helps|is helping|helping|help
+23|and|but|because|so
+24|is studying|study|studied|will study
+25|important|boring|noisy|peaceful`],
+["Điền từ 2: Khu phố","The new park (21) ___ very beautiful. It has a large lake, many trees and flowers. People come here to relax and (22) ___ nature. The new (23) ___ is more spacious than the old. Students love to study here. It has (24) ___ books, computers and a quiet reading area. The new shopping mall has (25) ___ facilities than any others.",`21|is|are|was|were
+22|enjoy|take|collect|look
+23|library|stadium|cinema|pagoda
+24|many|a little|little|much
+25|better|good|worse|bad`],
+["Điền từ 3: Kì quan","Vietnam has many natural wonders. Halong Bay is very (21) ___ with thousands of islands. Phong Nha-Ke Bang National Park (22) ___ home to many big caves, like Son Doong. This cave is much (23) ___ than other caves. You can find (24) ___ special animals and plants inside. Remember to (25) ___ beautiful photos!",`21|amazing|noisy|small|crowded
+22|is|are|am|be
+23|bigger|big|biggest|more big
+24|many|much|a little|any
+25|take|make|do|have`],
+["Điền từ 4: Ngôi nhà","My house is small but very nice. The living room is bright and (21) ___ because it has large windows. In my bedroom there is a (22) ___ full of comics. My family usually (23) ___ dinner together. After dinner, we often (24) ___ TV. At weekends, we water the flowers in our small (25) ___.",`21|comfortable|comfort|comfortably|comforting
+22|bookshelf|curtain|garden|carpet
+23|have|to having|having|to have
+24|watch|watches|watching|to watch
+25|garden|kitchen|bathroom|bedroom`],
+["Đọc hiểu 1: Trang An","Trang An is a famous tourist place in Ninh Binh Province. It has beautiful rivers, high mountains and green forests. The water is clear and the scenery is peaceful. Visitors can take boat trips, visit amazing caves and learn about the history of the area.\nThe boat trip is one of the most interesting things. Trang An is great for people who love nature and outdoor activities.",`“famous” is closest to|popular|quiet|modern|small
+“outdoor” is opposite to|indoor|outside|beside|next door
+Which is TRUE?|It has beautiful rivers and high mountains.|It is in Hai Phong.|The water is dirty.|There are no caves.
+What can visitors do?|Take boat trips and visit caves.|Go skiing.|Visit shopping centres.|Swim in the sea.
+Main idea?|A famous tourist attraction.|The history of Ninh Binh.|The food in Trang An.|How to get to Hai Phong.`],
+["Đọc hiểu 2: Thiên nhiên","Viet Nam has many amazing natural places. Ha Long Bay, in Quang Ninh, is famous for its green water and thousands of rock islands. Phong Nha–Ke Bang in Quang Binh has the world’s biggest cave, Son Doong, with an underground river. Fansipan, the highest mountain in Viet Nam, is called “the Roof of Indochina”. Visitors can walk up or take a cable car. These natural wonders welcome millions of visitors every year.",`Which is TRUE?|Fansipan is the highest mountain in Viet Nam.|Ha Long Bay is in Ha Noi.|Son Doong has no river.|Phong Nha is in Da Nang.
+“amazing” is closest to|wonderful|boring|easy|dangerous
+“biggest” is opposite to|smallest|tallest|longest|highest
+Which is NOT TRUE?|Son Doong is the smallest cave.|Ha Long Bay has many rock islands.|You can take a cable car up Fansipan.|Many people visit these places.
+Best title?|Natural Wonders of Viet Nam|Famous Cities of Viet Nam|Travel by Cable Car|Big Rivers of Viet Nam`],
+["Đọc hiểu 3: Hilltown","My name is Jimmy, and I live in a small town called Hilltown. About 9,000 people live here.\nThere are many shops, a supermarket, two banks, a post office and a police station. I often go to the market with my mum to buy fresh fruit, vegetables and meat.\nMy favourite place is the park in the town centre, with a playground. Next to the park is the café “Sweet Cake”. They have very tasty ice cream.\nI like Hilltown because it is quiet and friendly.",`Main idea?|Jimmy’s neighbourhood.|The food in Hilltown.|Jimmy’s hobbies.|Types of shops.
+“tasty” is closest to|delicious|bad|expensive|popular
+“quiet” is opposite to|busy|calm|peaceful|relaxed
+Which is NOT TRUE?|The park is next to a police station.|Hilltown is a small town.|Jimmy likes Hilltown.|There is a playground in the park.
+What can they buy at the market?|Fruit, vegetables and meat.|Books and newspapers.|Toys and clothes.|Ice cream and cakes.`],
+["Đọc hiểu 4: Hàng xóm","I live in a small but friendly neighborhood. In front of my home is a park where children play football. Next to the park is a small library. I often go there to read after school. Behind my house is a supermarket. It is very convenient.\nMy neighbors are kind and helpful. The streets are clean and the air is fresh. I love it because it is peaceful and comfortable.",`Where does the writer read after school?|the library|the park|the supermarket|a friend’s house
+“convenient” is closest to|useful|expensive|difficult|boring
+“peaceful” is opposite to|noisy|quiet|friendly|safe
+Which is NOT TRUE?|The library has many classrooms.|A park is in front of the house.|The supermarket is behind the house.|The writer goes to the library.
+Main idea?|The writer’s neighborhood|The writer’s family|The writer’s school|Favorite food`],
+["Sắp xếp hội thoại","a. Tom: Could you tell me the way to the hospital? b. Mary: Thanks. c. Tom: Go straight ahead.\n\nLinda/Peter: a. Let’s go to the movies. b. How about 7:45? c. That’s fine. What time? d. Sure. See you.\n\nKhoa: a. It’s next to the post office. b. Where is the museum? c. Thanks a lot!\n\nAn/Binh: a. Let’s visit Cat Ba. b. Good idea! How? c. By boat. d. What do you suggest, An?\n\nNam: a. Cross the road. b. Where is the gym? c. Thank you.\n\nMinh/Mai: a. Sure! What time? b. That’s fine. c. How about 8 a.m.? d. Let’s go to the zoo.",`Tom|a–c–b|a–b–c|b–a–c|b–c–a
+Linda và Peter|a–d–c–b|a–b–c–d|b–c–d–a|c–a–d–b
+Khoa|b–a–c|a–b–c|b–c–a|c–b–a
+An và Binh|d–a–b–c|a–b–d–c|d–b–a–c|b–a–c–d
+Nam|b–a–c|a–b–c|b–c–a|c–a–b
+Minh và Mai|d–a–c–b|b–d–c–a|a–b–c–d|d–c–b–a`]];
+
+// Viết lại câu: câu gốc|phần cho sẵn|đáp án đầy đủ
+const W=`Streets in my neighbourhood are narrower than those in yours.|Streets in your neighbourhood|Streets in your neighbourhood are wider than those in mine.
+It is necessary for us to keep the classroom clean and safe.|We must|We must keep the classroom clean and safe.
+How about visiting the city museum this weekend?|Why don’t we|Why don’t we visit the city museum this weekend?
+There is a police station to the right of my house.|My house|My house is to the left of the police station.
+The city is noisier than the countryside.|The countryside is|The countryside is quieter than the city.
+Don’t talk loudly in the library.|You mustn’t|You mustn’t talk loudly in the library.
+How about visiting the flower market this afternoon?|Why don’t we|Why don’t we visit the flower market this afternoon?
+The bookshop is behind the bakery.|The bakery is|The bakery is in front of the bookshop.
+Living in a house is more comfortable than living in a flat.|Living in a flat is|Living in a flat is less comfortable than living in a house.
+Don’t swim in this river.|You mustn’t|You mustn’t swim in this river.
+How about buying some peach blossoms for Tet?|Why don’t we|Why don’t we buy some peach blossoms for Tet?
+The supermarket is behind the bus stop.|The bus stop is|The bus stop is in front of the supermarket.
+The red dress is more expensive than the blue one.|The blue dress|The blue dress is cheaper than the red one.
+It is wrong of us to throw rubbish.|We mustn’t|We mustn’t throw rubbish.
+How about going to the park this weekend?|Why|Why don’t we go to the park this weekend?
+The cathedral is in front of the art gallery.|The art gallery|The art gallery is behind the cathedral.`.split('\n').map(x=>x.split('|'));
+
+const W_DISTRACTORS=[
+"Streets in your neighbourhood are narrower than those in mine.",
+"We mustn’t keep the classroom clean and safe.",
+"Why don’t we visiting the city museum this weekend?",
+"My house is to the right of the police station.",
+"The countryside is noisier than the city.",
+"You must talk loudly in the library.",
+"Why don’t we visits the flower market this afternoon?",
+"The bakery is behind the bookshop.",
+"Living in a flat is more comfortable than living in a house.",
+"You must swim in this river.",
+"Why don’t we bought some peach blossoms for Tet?",
+"The bus stop is behind the supermarket.",
+"The blue dress is more expensive than the red one.",
+"We must throw rubbish.",
+"Why we go to the park this weekend?",
+"The art gallery is in front of the cathedral."
+];
+
+const P=[
+["Khu em sống (chép và học thuộc)","My neighbourhood is in Hai Phong. There is a park, a school and many shops. The streets are clean. The houses are small and nice. The shops are big. I like the park because I can play there. I don’t like the traffic because it is very noisy. I love my neighbourhood."],
+["Điểm du lịch (chép và học thuộc)","Ha Long Bay is in Quang Ninh. It is very beautiful. The water is blue. There are many islands and big caves. You can go by boat. You can swim in the sea. You can eat seafood. It is a great place for families. I like Ha Long Bay very much. I want to visit it again."]
+];
+
+const HINT=["kì quan thiên nhiên","ô nhiễm (khói từ nhà máy)","câu phủ định → any","yên bình HƠN: more ... than","trang trí nhà đón Tết","túi ngủ = sleeping bag","thư viện: PHẢI giữ yên lặng","kì quan TỰ NHIÊN (tính từ)","câu phủ định → any","to hơn: bigger (gấp đôi g)","giờ thi: KHÔNG ĐƯỢC nói chuyện","sum họp gia đình","nhà ga = railway station","ít xe → yên tĩnh","có than → rộng hơn: wider","không được phép → mustn’t","câu phủ định → any","hòn đảo","tụ họp lại","mua thuốc → hiệu thuốc","lời chúc năm mới","có than → more + tính từ","tham gia = join in","Look! → đang làm: are + V-ing"];
+
+const TIP={'Phát âm':'Đọc to từng từ, chú ý chữ gạch chân.','Từ vựng':'any: câu phủ định. than: so sánh hơn. mustn’t: cấm.','Thông':'must: phải. mustn’t: không được. should: nên.','Điền':'He/She/It → động từ thêm s. Now → am/is/are + V-ing.','Đọc':'Tìm từ trong câu hỏi ở bài đọc. closest: cùng nghĩa. opposite: trái nghĩa. NOT TRUE: câu SAI.','Sắp':'Câu hỏi đứng đầu, rồi trả lời, rồi cảm ơn / hẹn gặp.','Viết':'How about = Why don’t we. behind ↔ in front of.'};
+const tip=t=>TIP[Object.keys(TIP).find(k=>t.startsWith(k))]||'Đọc kỹ cấu trúc câu.';
+
+const rewriteLines=W.map(([q,s,a],i)=>`${q} → ${s} …|${a}|${W_DISTRACTORS[i]}`);
+S.push(['Viết lại câu','',rewriteLines.join('\n')]);
+
+const H2={};
+S[1][2].split('\n').forEach((x,i)=>{if(HINT[i])H2[x]=HINT[i]});
+
+const app=document.getElementById('app');
+function E(t,h,c){const e=document.createElement(t);e.innerHTML=h;if(c)e.className=c;app.append(e);return e}
+const u=s=>s.replace(/\[(\w+)\]/g,'<u>$1</u>');
+function clear(){app.innerHTML='';scrollTo(0,0)}
+
+const ALL=S.flatMap(([t,p,d])=>d.split('\n').filter(Boolean).map(l=>[t,p,l]));
+function again(){E('button','↺ Làm lại từ đầu').onclick=()=>quiz(ALL)}
+
+function shuffle(arr){
+ const a=arr.slice();
+ for(let j=a.length-1;j>0;j--){const k=Math.floor(Math.random()*(j+1));[a[j],a[k]]=[a[k],a[j]];}
+ return a;
+}
+
+function quiz(list){
+ let i=0,sc=0,miss=[];
+ (function show(){
+  clear();
+  if(i>=list.length){
+   E('h2',`Xong rồi! Em đúng ${sc}/${list.length} câu 🎉`);
+   if(miss.length)E('button','Làm lại các câu sai ('+miss.length+')').onclick=()=>quiz(miss);
+   again();
+   E('button','Xem bài viết đoạn văn').onclick=para;
+   return;
+  }
+  const [t,p,line]=list[i];
+  const parts=line.split('|');
+  const q=parts[0];
+  const c=parts[1];
+  const opts=shuffle(parts.slice(1).filter(Boolean));
+
+  E('h2',`${t}: câu ${i+1}/${list.length}`);
+  E('p','💡 '+tip(t));
+  if(p)E('p',p,'p');
+  E('p','<b>'+(/^\d+$/.test(q)?'Chọn đáp án cho chỗ trống ('+q+')':q)+'</b>');
+  if(H2[line])E('p','Gợi ý: '+H2[line]);
+
+  const bs=opts.map(o=>{
+   const x=E('button',u(o));
+   x.dataset.v=o;
+   x.onclick=()=>{
+    bs.forEach(k=>{k.disabled=true;if(k.dataset.v===c)k.className='ok';});
+    if(o===c)sc++;
+    else{x.className='no';miss.push(list[i]);}
+    E('button','<b>Câu tiếp theo</b>').onclick=()=>{i++;show();};
+   };
+   return x;
+  });
+  again();
+ })();
+}
+
+function para(){
+ clear();
+ P.forEach(([q,a])=>{
+  E('p','<b>'+q+'</b>');
+  const ta=E('textarea','');ta.rows=6;
+  const b=E('button','Xem bài mẫu'),r=E('p','');
+  b.onclick=()=>r.textContent=a;
+ });
+ again();
+}
+
+quiz(ALL);
+</script></body></html>
